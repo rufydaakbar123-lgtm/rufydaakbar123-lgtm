@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Rufyda Jan - Data Analyst, Banking &amp; Retail Analytics, ML &amp; Generative AI">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0095B8"/>
+      <stop offset="52%" stop-color="#0570B5"/>
+      <stop offset="100%" stop-color="#0942A8"/>
+    </linearGradient>
+    <linearGradient id="waveBackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#007A9E"/>
+      <stop offset="55%" stop-color="#045A99"/>
+      <stop offset="100%" stop-color="#062F82"/>
+    </linearGradient>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Outfit', Helvetica, Arial, sans-serif;
+        font-size: 62px;
+        font-weight: 800;
+        fill: #FFFFFF;
+        letter-spacing: -0.5px;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Outfit', Helvetica, Arial, sans-serif;
+        font-size: 22px;
+        font-weight: 600;
+        fill: #FFFFFF;
+        opacity: 0.96;
+      }
+    </style>
+  </defs>
+
+  <!-- Base solid back wave layer (matches crisp dual-wave silhouette) -->
+  <path fill="url(#waveBackGrad)" d="M0,0 L1200,0 L1200,204 Q980,236 740,214 T280,224 Q130,228 0,210 Z"/>
+
+  <!-- Foreground vibrant teal-to-royal-blue waving gradient -->
+  <path fill="url(#bgGrad)" d="M0,0 L1200,0 L1200,192 Q960,176 720,198 T240,206 Q110,208 0,194 Z"/>
+
+  <!-- Centered Name & Subtitle -->
+  <text x="600" y="102" text-anchor="middle" dominant-baseline="middle" class="title">Rufyda Jan</text>
+  <text x="600" y="148" text-anchor="middle" dominant-baseline="middle" class="subtitle">Data Analyst &#8226; Banking &amp; Retail Analytics &#8226; ML &amp; Generative AI</text>
+</svg>

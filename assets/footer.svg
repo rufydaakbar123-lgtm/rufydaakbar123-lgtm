@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Turning Data into Insights">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0942A8"/>
+      <stop offset="50%" stop-color="#0570B5"/>
+      <stop offset="100%" stop-color="#0095B8"/>
+    </linearGradient>
+    <linearGradient id="footBackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#062F82"/>
+      <stop offset="50%" stop-color="#045A99"/>
+      <stop offset="100%" stop-color="#007A9E"/>
+    </linearGradient>
+    <style>
+      .foot-text {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Outfit', Helvetica, Arial, sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        fill: #FFFFFF;
+      }
+    </style>
+  </defs>
+
+  <path fill="url(#footBackGrad)" d="M0,120 L1200,120 L1200,26 Q940,4 660,24 T180,14 Q80,10 0,24 Z"/>
+  <path fill="url(#footGrad)" d="M0,120 L1200,120 L1200,34 Q960,48 700,30 T220,24 Q100,22 0,34 Z"/>
+  <text x="600" y="76" text-anchor="middle" dominant-baseline="middle" class="foot-text">Turning Data into Insights</text>
+</svg>
