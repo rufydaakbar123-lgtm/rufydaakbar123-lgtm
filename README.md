@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Waving Gradient Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F3460,100:00D2FF&height=210&section=header&text=Rufyda%20Jan&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Analyst%20%7C%20Banking%20%26%20Retail%20Analytics%20%7C%20ML%20%26%20Generative%20AI&descAlignY=62&descSize=18&descColor=CBD5E1&fontFamily=Outfit&animation=twinkling" width="100%" alt="Rufyda Jan Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0396BA,50:0572B3,100:08409E&height=220&section=header&text=Rufyda%20Jan&fontSize=64&fontColor=FFFFFF&fontAlignY=40&desc=Data%20Analyst%20%E2%80%A2%20Banking%20%26%20Retail%20Analytics%20%E2%80%A2%20ML%20%26%20Generative%20AI&descAlignY=66&descSize=22&descColor=FFFFFF&fontFamily=Outfit&animation=fadeIn" width="100%" alt="Rufyda Jan Banner" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/rufydaakbar123-lgtm">
@@ -350,4 +350,4 @@ graph TD
 <br />
 
 <!-- Footer Waving Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:0F3460,100:0A1120&height=130&section=footer&text=Turning%20Data%20into%20Insights&fontSize=24&fontColor=E2E8F0&fontAlignY=70&fontFamily=Outfit&animation=twinkling" width="100%" alt="Footer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08409E,50:0572B3,100:0396BA&height=130&section=footer&text=Turning%20Data%20into%20Insights&fontSize=24&fontColor=FFFFFF&fontAlignY=70&fontFamily=Outfit&animation=fadeIn" width="100%" alt="Footer Banner" />
